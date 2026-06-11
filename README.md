@@ -33,9 +33,3 @@ A premium, industry-grade UI automation framework built using **Playwright** and
 
 ## 🚀 Local Setup & Execution
 
-Follow these steps to run the automation suite locally on your machine:
-
-### 1. Clone the Repository
-```bash
-git clone [https://github.com/HasaliM23/E-commerce-WebSite-Automation-with-Playwright.git](https://github.com/HasaliM23/E-commerce-WebSite-Automation-with-Playwright.git)
-cd E-commerce-WebSite-Automation-with-Playwright
